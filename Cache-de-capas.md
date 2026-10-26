@@ -24,3 +24,5 @@ Cambiando el mismo texto en `app.py` en los dos casos:
 | Rebuild con orden malo | **10,5 s** | 7,3 s (se reinstala) |
 
 Con el orden correcto, el rebuild es unas 6 veces más rápido. La diferencia es casi exactamente el tiempo de `pip install`, que es lo que se reutiliza. En un proyecto donde cambia el código muchas veces al día, ese tiempo se paga en cada build.
+
+> **Nota:** la captura 07 es de una corrida anterior (21/10, 3,86 s medidos con `Measure-Command`) y la comparación de la tabla usa las capturas 08 y 09, hechas con el mismo cambio en `app.py`.
