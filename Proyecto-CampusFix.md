@@ -46,3 +46,6 @@ Con el cambio, el contenedor queda `healthy` en el puerto 9090:
 
 ## Pull request
 ![PR 6](https://raw.githubusercontent.com/Jcstevez/DYAS-Docker/main/docs/capturas/33-campusfix-pr6.png)
+El PR #6 se mezcló en `main` de CampusFix (commit `9c10d51`):
+
+![PR 6 mezclado](https://raw.githubusercontent.com/Jcstevez/DYAS-Docker/main/docs/capturas/34-campusfix-pr6-merged.png)
